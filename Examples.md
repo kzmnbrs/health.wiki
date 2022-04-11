@@ -1,5 +1,4 @@
-# Examples
-## Fasthttp
+# Fasthttp
 ```go
 package main
 
