@@ -11,7 +11,7 @@ import (
 
 	"github.com/valyala/fasthttp"
 
-	"health"
+	"github.com/KzmnbrS/health"
 )
 
 func main() {
