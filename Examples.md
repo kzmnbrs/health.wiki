@@ -23,8 +23,7 @@ func main() {
 		IdleTimeout: time.Second,
 	}
 
-	downDelay := time.Second * 5
-	health.SetDownDelay(downDelay)
+	health.SetDownDelay(time.Second * 5)
 	health.AddDownFn(func() {
 		fmt.Println("sigint")
 	})
@@ -39,7 +38,7 @@ func main() {
 		log.Fatal(err)
 	}
 
-	health.WaitDown(time.Second * 5)
+	health.WaitDown(time.Second * 30)
 }
 
 var cnt = uint32(0)
